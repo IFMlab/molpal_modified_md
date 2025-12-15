@@ -1,0 +1,15 @@
+# Demonstration
+## I
+`great_functions.py` ⏤ a Python file with useful functions, such as running multiple MOLPAL ablations using only Python functions.
+
+`Best10_datasets.ipynb` ⏤ a notebook with a retrospective study where ROC AUC is calculated.
+Relevant files for this notebook:
+- `input_oracle_TYK2.ini`
+- `TYK2_final.csv`
+
+## II
+`moldynam.ipynb` ⏤ a notebook with an example of how to run a prospective study using the **`moldynam`** objective and GROMACS calculations.
+
+`moldynam_obj.ini` ⏤ an objective configuration file for **`moldynam`**.
+
+**Note**: In `molpal/objectives/moldynam.py`, in the `forward` method, there could be a bug. Possibly, there are excessive reruns of calculations for SMILES that were already evaluated in previous iterations. Right now, this is not checked or tested.
