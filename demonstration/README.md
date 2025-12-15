@@ -1,6 +1,6 @@
 # Demonstration
 ## I
-`great_functions.py` ⏤ a Python file with useful functions, such as running multiple MOLPAL ablations using only Python functions.
+`great_functions.py` ⏤ a Python file with useful functions, such as running multiple MOLPAL ablations (== replicas) using only Python functions.
 
 `Best10_datasets.ipynb` ⏤ a notebook with a retrospective study where ROC AUC is calculated.
 Relevant files for this notebook:
