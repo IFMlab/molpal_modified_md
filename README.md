@@ -1,3 +1,8 @@
+[ Modified version by Gregory Sinenka.
+moldynam Objective class was added to incorporate MD simulations oracle
+see demonstration folder for additional examples ]
+
+
 # MolPAL: Molecular Pool-based Active Learning
 # Efficient Exploration of Virtual Chemical <br/> Libraries through Active Learning
 
