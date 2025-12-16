@@ -8,8 +8,10 @@ Relevant files for this notebook:
 - `TYK2_final.csv`
 
 ## II
-`moldynam.ipynb` ⏤ a notebook with an example of how to run a prospective study using the **`moldynam`** objective and GROMACS calculations.
+`moldynam.ipynb` ⏤ a notebook with an example of how to run a prospective study using the **`moldynam`** objective and GROMACS MD calculations.
 
 `moldynam_obj.ini` ⏤ an objective configuration file for **`moldynam`**.
+
+**Note**: the intended work of **`moldynam`** objective is as in the following. master_script.sh is placed in the folder, which has subfolders which in the name contain the names of all the SMILES of our ligand dataset. In every of such folder, there are 
 
 **Note**: In `molpal/objectives/moldynam.py`, in the `forward` method, there could be a bug. Possibly, there are excessive reruns of calculations for SMILES that were already evaluated in previous iterations. Right now, this is not checked or tested.
